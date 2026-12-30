@@ -3834,6 +3834,19 @@
   "faucets": ["https://pool.virbicoin.com/faucet"],
   "infoURL": "https://www.virbicoin.com"
 }, {
+  "name": "PNX Mainnet",
+  "chainId": 330,
+  "shortName": "pnx",
+  "networkId": 330,
+  "nativeCurrency": {
+    "name": "PNX",
+    "symbol": "PNX",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.pnxchain.com"],
+  "faucets": [],
+  "infoURL": "https://pnxchain.com"
+}, {
   "name": "Telos zkEVM Testnet",
   "chainId": 331,
   "shortName": "telos-zkevm-testnet",

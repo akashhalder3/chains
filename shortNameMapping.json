@@ -294,6 +294,7 @@
   "grvt": "eip155:325",
   "grvt-sepolia": "eip155:326",
   "virbicoin": "eip155:329",
+  "pnx": "eip155:330",
   "telos-zkevm-testnet": "eip155:331",
   "omaxt": "eip155:332",
   "es-m": "eip155:333",
